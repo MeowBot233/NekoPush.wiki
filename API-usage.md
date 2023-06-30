@@ -21,9 +21,9 @@ The response will be `ok` if your message is pushed without problem.
 The response will be `Bad request` if some required params are missing.
 Otherwise the response will be the error message.
 
-For example:
+**For example:**
 
-Make a get request to `https://push.meowbot.page/push?token=12345&text=Hello` will result in message `Hello` being pushed to chatid `12345` (if the chatid exists)
+Make a get request to `https://push.meowbot.page/push?token=12345&text=Hello` will result in message `Hello` being pushed to user with token `12345` (if the token exists)
 
 #### PUSH method
 
@@ -41,7 +41,7 @@ All PUSH requests must set `Content-Type` to `application/json` in their headers
 
 *Currently `callback_data` buttons don't have any effect.*
 
-For example:
+**For example:**
 
 ```JSON
 {
