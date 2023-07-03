@@ -1,5 +1,5 @@
 # Welcome to the NekoPush wiki 😺!
 
-[API usage](./ApiUsage)
+[API usage](./API-usage)
 
 [Deploying your own instance](./Deploying)
